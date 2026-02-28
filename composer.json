@@ -1,0 +1,39 @@
+{
+  "name": "dis-fx/fx-web-starter",
+  "description": "100% proprietary web starter skeleton - zero third-party dependencies",
+  "type": "project",
+  "license": "proprietary",
+  "homepage": "https://github.com/dis-fx/fx-web-starter",
+  "support": {
+    "email": "framework@digitalintelligentsolutions.om"
+  },
+  "require": {
+    "dis-fx/fx-nucleus": "^0.1.0|dev-master",
+    "dis-fx/fx-router": "^0.1.0|dev-main",
+    "dis-fx/fx-sentinel": "^0.1.0|dev-main",
+    "dis-fx/fx-vault": "^0.1.0|dev-main"
+  },
+  "require-dev": {},
+  "conflict": {
+    "symfony/symfony": "*",
+    "symfony/http-kernel": "*",
+    "symfony/routing": "*",
+    "symfony/security": "*",
+    "illuminate/support": "*",
+    "illuminate/auth": "*",
+    "illuminate/routing": "*",
+    "illuminate/http": "*",
+    "monolog/monolog": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Dis\\FictionX\\WebStarter\\": "src/"
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": false
+  }
+}
